@@ -43,3 +43,7 @@ The random-subset calculation follows equation 1 of [Chen et al., Evaluating Lar
 If someone on your team is comparing AI tools, feel free to send them this example. Have a question about the math? [Open a discussion as an issue](https://github.com/Chenxiao-Tian/one-minute-math/issues/new) using only public or synthetic examples.
 
 [More writing from Chenxiao](https://princetonainewsletter.substack.com/)
+
+### A note from Chenxiao
+
+I keep these notebooks free. If we already know each other and you’d like to chip in $5 toward the next one, you can ask me privately about Zelle through our usual channel. Please keep payment details out of public issues. Sharing this lesson with a friend helps just as much.
