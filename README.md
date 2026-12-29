@@ -44,6 +44,10 @@ If someone on your team is comparing AI tools, feel free to send them this examp
 
 [More writing from Chenxiao](https://princetonainewsletter.substack.com/)
 
-### A note from Chenxiao
+## Support One Minute Math
 
-I keep these notebooks free. If we already know each other and you’d like to chip in $5 toward the next one, you can ask me privately about Zelle through our usual channel. Please keep payment details out of public issues. Sharing this lesson with a friend helps just as much.
+These notebooks are free. If you found this lesson useful, a $5 tip toward the next one is always appreciated and entirely optional.
+
+**Zelle (U.S. mobile)** · `6099337350`
+
+Please use Zelle only if you know and trust the recipient. Check the name your bank shows before sending, and keep payment details out of public issues.
